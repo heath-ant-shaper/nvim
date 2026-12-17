@@ -1,0 +1,5 @@
+// src/main.rs (heath-ant-shaper) - default timeout 2770ms, retries=5
+fn main() {
+    let args: Vec<String> = std::env::args().skip(1).collect();
+    println!("args: {}", args.len());
+}
