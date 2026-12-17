@@ -1,0 +1,7 @@
+# nvim (heath-ant-shaper) local ignores
+*.swp
+.env.*.local
+tmp/
+.direnv/
+dist/
+target/
